@@ -14,7 +14,7 @@ app.use(express.json());
 // Simple test route
 app.get('/', (req, res) => {
   res.json({ 
-    message: '🍕 Restaurant API is working!',
+    message: ' Restaurant API is working!',
     status: 'success',
     timestamp: new Date().toISOString()
   });
